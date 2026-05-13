@@ -2,6 +2,10 @@
 
 A fast, ergonomic CLI video compressor written in Rust, powered by FFmpeg.
 
+## TLDR
+[Download the executable](https://drive.google.com/file/d/1yINFkKSq3TA1Hop7dcG3rPC8dD1GMfZB/view?usp=drive_link
+)
+
 ## Requirements
 
 - **FFmpeg** installed on your system
